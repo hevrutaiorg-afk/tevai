@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TevAI — Regenerative Intelligence Infrastructure</title>
+  <meta name="description" content="TevAI is a proposed framework for integrating computing, energy, water, ecology, agriculture, education and community. Explore the vision and proposed feasibility study." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -697,6 +698,24 @@
       color: rgba(248,245,239,0.35); margin-bottom: 1.8rem;
     }
     .footer-copy { font-size: 0.78rem; color: rgba(248,245,239,0.28); font-weight: 300; }
+    /* Research and first steps */
+    .hero-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:.8rem; margin-top:2rem; }
+    .hero-actions a { border:1px solid #fff; color:#fff; text-decoration:none; border-radius:3px; padding:.8rem 1.25rem; font-size:.87rem; font-weight:500; background:rgba(9,28,13,.6); }
+    .hero-actions a:first-child { background:#f8f5ef; color:#2d5016; border-color:#f8f5ef; }
+    .hero-actions a:focus-visible,.study a:focus-visible { outline:3px solid #d4891a; outline-offset:4px; }
+    .study { background:var(--white); padding:6rem 2rem; scroll-margin-top:5rem; }
+    .study .section-intro { max-width:780px; margin: 1rem auto 2rem; }
+    .study-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 220px),1fr)); gap:1rem; margin:2rem auto; max-width:980px; }
+    .study-card { padding:1.5rem; background:#fffdf7; border:1px solid #d8d9c8; border-top:3px solid var(--sage); border-radius:3px; }
+    .study-card h3 { color:var(--forest); font-size:1.15rem; margin-bottom:.65rem; }
+    .study-card p { line-height:1.65; color:#343d32; font-size:.95rem; }
+    .study-stat { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:2.6rem; line-height:1; display:block; color:var(--forest); margin-bottom:.65rem; }
+    .study-source,.study-status,.concept-caption { max-width:900px; margin:1rem auto; color:#47563c; line-height:1.7; font-size:.88rem; text-align:center; }
+    .study-source a,.study-status a { color:var(--forest); text-decoration:underline; }
+    .study-subtitle { font-family:'Cormorant Garamond',serif; font-size:2.2rem; text-align:center; margin:3.5rem 0 .9rem; color:var(--forest); }
+    .study-status { background:#e8ecdf; padding:1.1rem 1.4rem; border-radius:3px; }
+    .study-actions { text-align:center; margin-top:2rem; }
+    .study-actions a { display:inline-block; border-radius:3px; background:var(--forest); padding:.95rem 1.5rem; color:var(--white); text-decoration:none; }
   </style>
 </head>
 <body>
@@ -711,6 +730,7 @@
       <li><a href="#curriculum">The Idea</a></li>
       <li><a href="#slowai">Slow AI</a></li>
       <li><a href="#model">The Model</a></li>
+      <li><a href="#pilot">Research &amp; Pilot</a></li>
       <li><a href="#israel">Why Israel</a></li>
       <li><a href="#founder">Founder</a></li>
       <li><a href="#contact">Connect</a></li>
@@ -732,6 +752,7 @@
     <p class="hero-tagline">
       This is not anti-AI. It is anti-disconnection.
     </p>
+    <div class="hero-actions"><a href="#pilot">Explore the proposed pilot</a><a href="#model">See the concept</a></div>
   </section>
 
   <!-- DISCONNECTION -->
@@ -860,7 +881,8 @@
         <em>The system is.</em>
       </p>
       <div class="reveal" style="margin-top:4rem;">
-        <img src="path.jpg" alt="Path through TevAI campus" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:3px;box-shadow:0 20px 60px rgba(45,80,22,0.12);" />
+        <img src="path.jpg" alt="Concept illustration of a path through a possible TevAI campus" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:3px;box-shadow:0 20px 60px rgba(45,80,22,0.12);" />
+        <p class="concept-caption">Concept illustration — imagined campus, not an existing facility.</p>
       </div>
     </div>
   </section>
@@ -870,7 +892,7 @@
     <div class="section-inner">
       <p class="section-label reveal">How It Works</p>
       <h2 class="section-title reveal">A Living Systems Model</h2>
-      <p class="section-intro reveal">Every output becomes an input. Every cost is met with an act of stewardship.</p>
+      <p class="section-intro reveal">Where feasible, one system’s output becomes another’s useful input. Remaining resource costs must be measured and addressed.</p>
       <div class="model-grid reveal">
         <div class="model-card">
           <span class="card-icon">⚡</span>
@@ -880,17 +902,17 @@
         <div class="model-card">
           <span class="card-icon">☀️</span>
           <h3 class="card-title">Energy</h3>
-          <p class="card-text">Renewable energy integrated into campus design — solar, wind, and clean systems people can see and understand.</p>
+          <p class="card-text">Evaluate appropriate low-carbon power, storage and efficient cooling. Make the energy system and its tradeoffs understandable.</p>
         </div>
         <div class="model-card">
           <span class="card-icon">💧</span>
           <h3 class="card-title">Water</h3>
-          <p class="card-text">Visible water stewardship: reuse, retention, irrigation, and education embedded into every landscape decision.</p>
+          <p class="card-text">Assess reclaimed water, reuse, retention and irrigation against local water availability, quality, and regulatory constraints.</p>
         </div>
         <div class="model-card">
           <span class="card-icon">🌿</span>
           <h3 class="card-title">Agriculture</h3>
-          <p class="card-text">Greenhouses warmed by server heat. Year-round food production. Regenerative farming as living demonstration.</p>
+          <p class="card-text">Evaluate compatible heat recovery for greenhouses or other users, accounting for temperature, seasonal demand, water, and energy.</p>
         </div>
         <div class="model-card">
           <span class="card-icon">🦋</span>
@@ -898,14 +920,45 @@
           <p class="card-text">Pollinator habitats, native restoration, biodiversity monitoring, and ecological research woven through the campus.</p>
         </div>
         <div class="model-card">
+          <span class="card-icon">📚</span>
+          <h3 class="card-title">Education</h3>
+          <p class="card-text">Make computing’s physical resource flows visible through safe learning experiences, with accessibility, security and stewardship in mind.</p>
+        </div>
+        <div class="model-card">
           <span class="card-icon">🎓</span>
           <h3 class="card-title">Community</h3>
-          <p class="card-text">Housing, research fellowships, collaborative workspaces — people living within the ecosystem they help steward.</p>
+          <p class="card-text">A longer-term vision of fellowships, learning and gathering spaces shaped by local priorities, consent and feasibility.</p>
         </div>
       </div>
       <div class="reveal" style="margin-top:4rem;">
-        <img src="greenhouse.jpg" alt="Greenhouse interior" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:3px;box-shadow:0 20px 60px rgba(45,80,22,0.15);" />
+        <img src="greenhouse.jpg" alt="Concept illustration of a greenhouse" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:3px;box-shadow:0 20px 60px rgba(45,80,22,0.15);" />
+        <p class="concept-caption">Concept illustration — heat recovery and crop suitability require site-specific testing.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH AND PILOT -->
+  <section class="study" id="pilot">
+    <div class="section-inner">
+      <p class="section-label">Why now</p>
+      <h2 class="section-title">AI has a physical footprint.</h2>
+      <p class="section-intro">The International Energy Agency estimates global data-center electricity use will nearly double between 2025 and 2030 in its central projection. Compute must be planned with the resources and communities it depends on.</p>
+      <div class="study-grid">
+        <div class="study-card"><strong class="study-stat">485 TWh</strong><p>Global data-center electricity use, 2025 estimate.</p></div>
+        <div class="study-card"><strong class="study-stat">950 TWh</strong><p>Global data-center electricity use, 2030 central projection — not a measured result.</p></div>
+        <div class="study-card"><strong class="study-stat">+50%</strong><p>Electricity growth at AI-focused data centers in 2025.</p></div>
+      </div>
+      <p class="study-source">Source: <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary" target="_blank" rel="noopener noreferrer">IEA, Key Questions on Energy and AI (2026)</a>. Both TWh values include all data centers, not only AI.</p>
+      <h3 class="study-subtitle">Start with one site and one resource pathway.</h3>
+      <p class="section-intro">A proposed 8–12 week feasibility study after securing a willing host and the necessary data. Heat-recovery research suggests opportunities, with results depending on site-specific conditions.</p>
+      <div class="study-grid">
+        <div class="study-card"><h3>Establish the baseline</h3><p>Document the site’s computing load, rejected heat, energy, water, cost, reliability and relevant community constraints.</p></div>
+        <div class="study-card"><h3>Compare alternatives</h3><p>Evaluate one viable heat recipient or water-reuse opportunity against the baseline; quantify seasonal fit, additional resource consumption, cost and learning value.</p></div>
+        <div class="study-card"><h3>Decide whether to proceed</h3><p>Invite technical and community review. Produce a feasibility plan with transparent assumptions and a go/no-go recommendation.</p></div>
+      </div>
+      <p class="study-source">Further reading: <a href="https://www.ri.se/en/design-and-resource-use-characterization-of-swedish-air-cooled-data-center-to-greenhouse-symbioses" target="_blank" rel="noopener noreferrer">RISE, data-center-to-greenhouse symbioses (2026)</a>.</p>
+      <p class="study-status"><strong>Current stage:</strong> independent founder-led concept and research proposal. No confirmed site, partner, operating campus or demonstrated impact. Northern Israel is the founding long-term vision; a first feasibility study can occur wherever a suitable host and collaborators emerge.</p>
+      <div class="study-actions"><a href="mailto:hello.tevai@gmail.com?subject=TevAI%20feasibility%20conversation">Discuss a feasibility study</a></div>
     </div>
   </section>
 
@@ -943,7 +996,8 @@
       <h2 class="section-title reveal">Intelligence in Service of Life</h2>
       <p class="section-intro reveal">How computation, ecology, agriculture, education, and community become one integrated living system.</p>
       <div class="reveal" style="margin-top:3rem;">
-        <img src="campus-aerial.jpg" alt="TevAI campus aerial view" style="width:100%;max-width:900px;display:block;margin:0 auto;box-shadow:0 30px 80px rgba(45,80,22,0.15);border-radius:3px;" />
+        <img src="campus-aerial.jpg" alt="Concept illustration of a possible TevAI campus from above" style="width:100%;max-width:900px;display:block;margin:0 auto;box-shadow:0 30px 80px rgba(45,80,22,0.15);border-radius:3px;" />
+        <p class="concept-caption">Founder’s campus concept illustration — no site secured or construction underway.</p>
       </div>
     </div>
   </section>
@@ -1000,9 +1054,9 @@
           <p class="founder-label">The Builder</p>
           <h3 class="founder-name">Stacy<br>La Mell</h3>
           <div class="founder-credentials">
-            <p class="credential">Environmental educator — 10 years directing programs on a 230-acre farm-based nature center</p>
-            <p class="credential">AI innovator and founder — HevrutAI forensic AI verification system</p>
-            <p class="credential">Youth &amp; Community Director — North Suburban Synagogue Beth El, Highland Park, Illinois</p>
+            <p class="credential">Environmental educator — nearly a decade directing programs on a 230-acre farm-based nature center</p>
+            <p class="credential">Creator of HevrutAI — a human-led practice of checking sources and challenging AI-generated claims</p>
+            <p class="credential">Youth Community Director — North Suburban Synagogue Beth El, Highland Park, Illinois</p>
             <p class="credential">Visual artist and lifelong systems thinker</p>
             <p class="credential">Rooted in the conviction that education, land, and technology belong together</p>
           </div>
@@ -1047,7 +1101,7 @@
     <img src="logo.png" alt="TevAI seal" style="width:60px;height:60px;object-fit:contain;margin-bottom:0.8rem;display:block;margin-left:auto;margin-right:auto;opacity:0.85;" />
     <p class="footer-logo">Tev<span>AI</span></p>
     <p class="footer-tag">Regenerative Intelligence Infrastructure</p>
-    <p class="footer-copy">© 2026 Stacy La Mell. All rights reserved. TevAI concept and content.</p>
+    <p class="footer-copy">© 2026 Stacy La Mell. All rights reserved. TevAI concept and content. Independent proposed vision; concept illustrations do not depict an operating campus.</p>
   </footer>
 
   <script>
