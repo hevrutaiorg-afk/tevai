@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Star@dom — A world worth playing for | TevAI</title>
-  <meta name="description" content="Star@dom is a proposed strategy and discovery game from TevAI. Discover six Star@dom energies, build thriving ecosystems, and explore a world worth playing for." />
+  <meta name="description" content="Star@dom is TevAI’s human-first worldbuilding and real-world discovery game in development. Find yourself, find your people, and make the world a better place." />
   <meta property="og:title" content="Star@dom — A world worth playing for" />
-  <meta property="og:description" content="Discover, connect and build. A new game concept from TevAI." />
-  <meta property="og:image" content="https://www.tevai.org/earthstar-assets/world.webp" />
+  <meta property="og:description" content="Build a living world. Explore the world around you. A human-first game in development, rooted in tikkun olam." />
+  <meta property="og:image" content="https://www.tevai.org/earthstar-assets/staradom-vault.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -800,16 +800,39 @@
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important}.particle{animation:none!important}}
 
+
+    /* Star@dom January 2027: human-first worldbuilding */
+    .es-promise {font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(1.6rem,3.25vw,2.35rem);line-height:1.22;color:#fff6d8;margin:0 auto 1rem;text-shadow:0 2px 15px #001710}
+    .es-root-note {margin-top:1rem}
+    .es-figure {margin:0;min-width:0}
+    .es-figure figcaption {font-size:.82rem;line-height:1.5;color:#526657;margin-top:.65rem}
+    .es-loop {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2.4rem}
+    .es-loop>div {padding:1.3rem 1.15rem;background:#f8f7ee;border:1px solid #c1cbbb;border-radius:6px;min-width:0}
+    .es-loop-icon {display:grid;place-items:center;width:46px;height:46px;font-size:1.65rem;color:#e9ce86;background:#1e4235;border-radius:50%;margin-bottom:.8rem}
+    .es-loop h3,.es-stage h3 {font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;line-height:1.15;color:#234c38;margin-bottom:.5rem}
+    .es-loop p,.es-stage p {font-size:.98rem;line-height:1.65;color:#395143}
+    .es-stage {display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;margin:2.2rem 0 0}
+    .es-stage>div {border-top:2px solid #adbb92;padding:1rem .35rem 0}
+    .es-human {background:linear-gradient(135deg,#0d2d25,#173e33);color:#f8f5e8}
+    .es-human .es-heading {color:#f6e2ac}
+    .es-human .es-copy {color:#e3ebdf}
+    .es-human .es-feature-grid>div {border-color:#98b09b68}
+    .es-human .es-feature-grid h3 {color:#f5dba2}
+    .es-human .es-feature-grid p {color:#e3ebdf}
+    .es-human-note {font-size:.94rem;line-height:1.7;color:#d6e2d2;border-left:2px solid #e9c77d;padding-left:1rem;margin-top:2rem;max-width:850px}
+    .es-section {scroll-margin-top:72px}
+    @media(max-width:760px){.es-promise{font-size:1.7rem}.es-loop{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.es-loop>div{padding:.9rem .75rem}.es-loop h3,.es-stage h3{font-size:1.4rem}.es-loop p,.es-stage p{font-size:.9rem}.es-stage{grid-template-columns:1fr;gap:1.1rem}.es-hero{min-height: min(800px,95svh)}}
+
   </style>
 </head>
 <body>
 
   <!-- NAV -->
     <nav id="nav" class="es-nav" aria-label="Main navigation">
-    <a href="#earthstar" class="es-brand">Star@dom<small>A TEVAI VISION</small></a>
+    <a href="#earthstar" class="es-brand">Star@dom<small>BY TevAI</small></a>
     <ul class="nav-links">
       <li><a href="#trailer">Watch</a></li>
-      <li><a href="#game">The Game</a></li>
+      <li><a href="#play">The Game</a></li>
       <li><a href="#tevai">TevAI</a></li>
       <li><a class="es-nav-join" href="#join">Join the movement</a></li>
     </ul>
@@ -818,12 +841,12 @@
   <main>
   <section id="earthstar" class="es-hero">
     <div class="es-hero-inner">
-      <p class="es-eyebrow">A game. A movement. A future worth living.</p>
+      <p class="es-eyebrow">A human-first worldbuilding game by TevAI</p>
       <h1 class="es-title">Star@dom</h1>
       <p class="es-tag">A world worth playing for.</p>
-      <p class="es-hero-copy">Discover extraordinary energy stars, combine their powers, and build thriving worlds. Win by making more than you take.</p>
-      <div class="es-buttons"><a class="es-btn" href="#trailer">Watch the trailer</a><a class="es-btn secondary" href="#game">Explore Star@dom</a></div>
-      <p class="es-note">An original game concept in development · A vision by Stacy La Mell</p>
+      <p class="es-hero-copy es-promise">Find yourself. Find your people.<br>Make the world a better place.</p><p class="es-hero-copy">Create a living world, earn energy through discovery, and bring what you learn back to the land and communities around you.</p>
+      <div class="es-buttons"><a class="es-btn" href="#play">Explore the game</a><a class="es-btn secondary" href="#trailer">Watch the concept trailer</a></div>
+      <p class="es-note">Private playable browser prototype · In development · Created by Stacy La Mell</p>
     </div>
   </section>
 
@@ -843,11 +866,11 @@
   <section id="game" class="es-section">
     <div class="es-wrap">
       <div class="es-split">
-        <img class="es-art" src="earthstar-assets/earthstars.webp" alt="Glowing spherical Star@dom collectibles containing miniature trees, rivers, sunlight, pollinators and cosmic energy." loading="lazy" />
+        <img class="es-art" src="earthstar-assets/staradom-vault.webp" alt="Six luminous crystal energy spheres, each encased in six-pointed interlocking Magen David geometry, containing miniature living worlds." loading="lazy" />
         <div>
           <p class="es-eyebrow" style="color:#72602f">Discover your energy stars</p>
           <h2 class="es-heading">Six energies.<br>One connected world.</h2>
-          <p class="es-copy">Energy stars are the signature treasures of the game. Discover, collect, trade and evolve them. Every combination opens new strategic possibilities, and each choice changes the world you build.</p>
+          <p class="es-copy">Six crystalline energy stars connect the natural world to your own creation. Discover and collect them, then spend their energies to shape a living sanctuary, one plot at a time.</p><p class="es-copy es-root-note">The Magen David and Merkaba-inspired geometry honor the Jewish roots of the game’s guiding principle, <em>tikkun olam</em> — repairing the world. The invitation is open to everyone.</p>
         </div>
       </div>
       <div class="es-families">
@@ -856,7 +879,7 @@
         <div class="es-family" style="--family:#7f8b3e"><h3>Terra</h3><p>Soil, minerals and land</p></div>
         <div class="es-family" style="--family:#82a7ab"><h3>Aero</h3><p>Wind and atmosphere</p></div>
         <div class="es-family" style="--family:#a95f8c"><h3>Vita</h3><p>Life, biodiversity and habitat</p></div>
-        <div class="es-family" style="--family:#6567ab"><h3>Nexus</h3><p>Intelligence and interconnection</p></div>
+        <div class="es-family" style="--family:#6567ab"><h3>Nexus</h3><p>Knowledge, community and interconnection</p></div>
       </div>
     </div>
   </section>
@@ -864,46 +887,66 @@
   <section class="es-section es-feature" id="play">
     <div class="es-wrap">
       <div class="es-split">
-        <div><h2 class="es-heading">The world is your strategy.</h2><p class="es-copy">Build living networks, outsmart challenges and compete or collaborate to create ecosystems that thrive. Seasonal changes, scarce resources and new combinations keep each adventure different.</p></div>
-        <img class="es-art" src="earthstar-assets/strategy.webp" alt="Concept illustration of interconnected habitats, greenhouses, water and renewable energy networks in a living game world." loading="lazy" />
+        <div><p class="es-eyebrow" style="color:#72602f">My World</p><h2 class="es-heading">Create a world.<br>Give it life.</h2><p class="es-copy">Begin with a small piece of land and a luminous six-pointed living heart. Choose where to place native groves, rain gardens, pollinator meadows, stone terraces, solar and wind systems, and spaces for community. Every sanctuary reflects its creator.</p><p class="es-copy es-root-note">In the current private prototype, players place and rearrange structures on hexagonal land, spend energy stars, discover modeled connections and unlock another ring of plots when they build four different living systems.</p></div>
+        <figure class="es-figure"><img class="es-art" src="earthstar-assets/strategy.webp" alt="Concept illustration of interconnected habitats, greenhouses, water and renewable energy networks in a living game world." loading="lazy" /><figcaption>Long-term worldbuilding concept art, not a screenshot of the current prototype.</figcaption></figure>
       </div>
-      <div class="es-feature-grid">
-        <div><h3>Explore &amp; collect</h3><p>Discover territories, regional energy stars and distinctive skins. Trade with other players and evolve your collection through play.</p></div>
-        <div><h3>Combine &amp; build</h3><p>Use compatible energies to unlock new habitats, food systems and resource networks. Make strategic choices that help the virtual world thrive.</p></div>
-        <div><h3>Compete &amp; collaborate</h3><p>Challenge friends, solve ecosystem puzzles and create resilient worlds together. Winning means making more than you take.</p></div>
+      <div class="es-loop" aria-label="The Star@dom gameplay loop">
+        <div><span class="es-loop-icon" aria-hidden="true">⌖</span><h3>Explore</h3><p>Discover a local landscape, an interest or a wisdom challenge.</p></div>
+        <div><span class="es-loop-icon" aria-hidden="true">✡</span><h3>Collect</h3><p>Earn themed energy stars by learning, observing and reflecting.</p></div>
+        <div><span class="es-loop-icon" aria-hidden="true">🌱</span><h3>Create</h3><p>Use your stars to build a sanctuary and connect living systems.</p></div>
+        <div><span class="es-loop-icon" aria-hidden="true">♡</span><h3>Connect</h3><p>Discover others, share experiences by choice and return with new ideas.</p></div>
       </div>
-      <div class="es-combo"><strong>Terra + Aqua + Vita → Forest regeneration</strong><span>One example of a proposed Star@dom combination. Game outcomes model ecological relationships; they are not measured real-world impact.</span></div>
+      <div class="es-combo"><strong>Terra + Vita → Native grove &nbsp;·&nbsp; Aqua + Terra → Rain garden</strong><span>Build them side by side to reveal a modeled habitat connection. The game illustrates relationships; it does not measure real-world environmental impact.</span></div>
+      <div class="es-stage"><div><h3>Playable now, privately</h3><p>A touch-oriented, two-dimensional browser prototype with Chicago and Tekoa demo worlds, an interactive star vault, land expansion, field quests and local save progress. The prototype uses region selection, public opportunity sources, self-reported discoveries and simulated connection codes.</p></div><div><h3>What comes next</h3><p>Richer 3D worldbuilding, persistent shared worlds, cooperative projects, live public activity discovery, physical collectibles and optional immersive experiences. These are development directions, not released features.</p></div></div>
     </div>
   </section>
 
   <section class="es-section es-real" id="discover">
     <div class="es-wrap">
       <div class="es-split">
-        <img class="es-art" src="earthstar-assets/discovery.webp" alt="Concept illustration of players exploring a green landscape and discovering a butterfly using a mobile device." loading="lazy">
-        <div><h2 class="es-heading">The adventure doesn’t end at the screen.</h2><p class="es-copy">Discover the real living world through optional outdoor quests, community events and region-specific treasures. Schools, gardens, farms and campuses could become places of wonder, play and stewardship.</p><p class="es-copy">Future expansions could include physical collectibles, storytelling, treasure exchanges and creative projects. Play your way — outdoors or digitally.</p></div>
+        <figure class="es-figure"><img class="es-art" src="earthstar-assets/discovery.webp" alt="Concept illustration of players exploring a green landscape and discovering a butterfly using a mobile device." loading="lazy"><figcaption>The real world is the classroom.</figcaption></figure>
+        <div><h2 class="es-heading">The adventure doesn’t end at the screen.</h2><p class="es-copy">Star@dom is designed to make the physical world part of play. Learn about a tree, join an outdoor yoga class, explore a cultural tradition, observe a watershed or participate in a public cleanup. Then reflect on what you discovered and bring that energy into your virtual sanctuary.</p><p class="es-copy">Your personal constellation is a growing map of interests and curiosity, not a personality score or a judgment of worth. Safe, accessible alternatives are part of the design.</p></div>
+      </div>
+      <div class="es-feature-grid es-discovery-paths">
+        <div><h3>Find yourself</h3><p>Explore ecology, movement, art, natural building, anthropology, history, astronomy and spiritual or ethical traditions. Jewish learning and other traditions can offer optional paths; symbolic interpretation is distinguished from evidence-based knowledge.</p></div>
+        <div><h3>Find your people</h3><p>Discover public community activities organically, even where no sponsoring host has joined Star@dom. Future local circles and opt-in group quests can help people meet through shared interests.</p></div>
+        <div><h3>Repair the world</h3><p>Ask good questions, investigate resource needs, compare sources and learn from different experiences. Reward curiosity, evidence, collaboration and stewardship rather than ideological conformity or claims of virtue.</p></div>
       </div>
       <div class="es-locations">
-        <div><h3>Start local. Chicago.</h3><p>Potential discovery partners to approach after sponsorship include the <a href="https://www.chicagobotanic.org/about">Chicago Botanic Garden</a>, <a href="https://naturemuseum.org/programs">Peggy Notebaert Nature Museum</a> and <a href="https://soilandsoulfarm.org/pages/our-story">Institute of Soil &amp; Soul</a>.</p></div>
-        <div><h3>Think global. Israel.</h3><p>Explore possibilities with <a href="https://www.lotem.net/emek-hashalom">LOTEM’s Emek HaShalom Farm</a>, <a href="https://kibbutzlotan.com/en/about-cfce-en/">Kibbutz Lotan’s Center for Creative Ecology</a> and other farms, kibbutzim and educational campuses.</p></div>
+        <div><h3>Chicago · Great Lakes</h3><p>Imagine a lakeshore observation or cleanup, a native garden visit or a park stewardship project. Public starting points include the <a href="https://www.pdhp.org/get-involved/volunteer">Highland Park Park District volunteer program</a>, <a href="https://www.chicagoparkdistrict.com/volunteer">Chicago Park District</a> and <a href="https://www.chicagobotanic.org/about">Chicago Botanic Garden</a>.</p></div>
+        <div><h3>Tekoa · Judean Hills</h3><p>Imagine discovering natural building, olive terraces, local art, music, movement or cultural history. Explore public information from the <a href="https://tekoaartcenter.org.il/">Tekoa Art Center</a> and <a href="https://tekoa.org.il/">Tekoa community website</a>, then bring the experience into a distinct sanctuary.</p></div>
       </div>
-      <p class="study-source">Illustrative prospective collaborators; no partnership is implied. Field activities would be optional, approved by hosts and accessible.</p>
+      <p class="study-source">Chicago and Tekoa are illustrative prototype regions, not confirmed pilots or partnerships. These are public source links, not verified current events or bookings; eligibility, dates, access and safety must be checked with organizers. No precise location tracking is used in the prototype.</p>
+    </div>
+  </section>
+
+  <section id="human-first" class="es-section es-human">
+    <div class="es-wrap">
+      <h2 class="es-heading">Technology should return us to life.</h2>
+      <p class="es-copy">TevAI’s Slow AI philosophy asks whether intelligence makes humans more capable, curious and connected away from the screen. Star@dom applies that test to play.</p>
+      <div class="es-feature-grid">
+        <div><h3>Human agency</h3><p>Design for meaningful, finite sessions, freedom to stop, and voluntary offline discovery. Future AI guidance and immersive play must preserve accessibility, user control and natural stopping points.</p></div>
+        <div><h3>Consent &amp; safety</h3><p>Connection and sharing should be opt-in, with human review before publishing. Before youth pilots or live matchmaking, age-appropriate safeguards, moderation, guardian oversight and privacy protections must be independently evaluated.</p></div>
+        <div><h3>Accountable intelligence</h3><p>Distinguish evidence, inference, beliefs and modeled outcomes. Require human approval, auditable safeguards and the ability to shut down higher-risk automation. Test the safeguards rather than assume AI is infallible.</p></div>
+      </div>
+      <p class="es-human-note">Longer-term aspirations include consent-based phone-to-phone connections, shareable private recaps, and transparent partner-funded credits for real activities. No money, verified attendance, proximity or impact is claimed by the current demo.</p>
     </div>
   </section>
 
   <section id="join" class="es-section es-join">
     <div class="es-wrap">
       <h2 class="es-heading">Let’s make regeneration desirable.</h2>
-      <p class="es-copy">Star@dom invites people to make stewardship part of how we play, explore and live. We are seeking creative game developers, strategic sponsors, educators and future community partners to bring the vision to life.</p>
-      <div class="es-buttons"><a class="es-btn" href="mailto:hello.tevai@gmail.com?subject=StarAdom%20collaboration">Help build Star@dom</a><a class="es-btn secondary" href="#tevai">Discover the vision behind the game</a></div>
-      <p class="es-note">Star@dom is the current working game title and proposed experience. The name has not been formally trademark-cleared. A commercial release is not yet available.</p>
+      <p class="es-copy">Star@dom invites people to make stewardship part of how we play, explore and live. We are seeking game designers, mobile developers, experiential educators, accessibility and safety specialists, strategic sponsors and community partners to develop and test the next version.</p>
+      <div class="es-buttons"><a class="es-btn" href="mailto:hello.tevai@gmail.com?subject=StarAdom%20collaboration%20and%20private%20preview">Help build Star@dom</a><a class="es-btn secondary" href="#tevai">Discover the vision behind the game</a></div>
+      <p class="es-note">Star@dom is the current working title, not formally trademark-cleared. The playable prototype remains private; a public or commercial release is not yet available. Contact TevAI to discuss a private preview or collaboration.</p>
     </div>
   </section>
 
   <section class="es-bridge">
     <img src="logo.png" alt="TevAI seal" loading="lazy"/>
     <h2 class="es-heading">There is a bigger world behind Star@dom.</h2>
-    <p class="es-copy">Star@dom is the cultural expression of TevAI: Regenerative Intelligence Infrastructure. A movement in which technological intelligence serves living systems.</p>
-    <a href="#tevai">Explore TevAI’s founding vision ↓</a>
+    <p class="es-copy">Star@dom is the cultural and educational expression of TevAI: Regenerative Intelligence Infrastructure. Its virtual worlds introduce the thinking behind physical resource networks — where appropriately verified surplus heat, water, materials or other resources might serve a real need in the surrounding community.</p><p class="es-copy es-root-note">A future resource-intelligence layer could map those opportunities and translate suitable, verified learning pathways into quests. Industrial resource exchanges would require separate feasibility, engineering, consent and impact assessment.</p>
+    <a href="#tevai">Explore TevAI’s founding vision</a>
   </section>
 
   <!-- TevAI founding vision -->
@@ -1281,7 +1324,7 @@
     <img src="logo.png" alt="TevAI seal" style="width:60px;height:60px;object-fit:contain;margin-bottom:0.8rem;display:block;margin-left:auto;margin-right:auto;opacity:0.85;" />
     <p class="footer-logo">Tev<span>AI</span></p>
     <p class="footer-tag">Regenerative Intelligence Infrastructure</p>
-    <p class="footer-copy">© 2026 Stacy La Mell. All rights reserved. TevAI and Star@dom concept and content. Illustrations depict the game vision, not footage from a commercial release or an operating campus.</p>
+    <p class="footer-copy">© 2026–2027 Stacy La Mell. All rights reserved. TevAI and Star@dom concept and content. Illustrations depict the game vision, not gameplay footage from a commercial release or an operating campus.</p>
   </footer>
 
   <script>
